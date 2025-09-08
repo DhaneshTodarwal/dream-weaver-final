@@ -1,0 +1,36 @@
+{
+  "name": "dream-weaver",
+  "version": "1.0.0",
+  "description": "An MVP that turns a spoken dream into structured scenes, generated visuals, and narrated audio.",
+  "type": "module",
+  "main": "script.js",
+  "scripts": {
+  "dev": "node local-dev-server.mjs",
+  "start": "node local-dev-server.mjs",
+  "vercel": "vercel dev",
+  "mock": "MOCK_MODE=true node local-dev-server.mjs",
+  "fast": "node fast-blueprint.mjs",
+  "voices": "node list-voices.mjs",
+  "test-complete": "node test-complete.mjs",
+    "lint": "echo 'No linter configured'",
+    "test": "node test-complete.mjs"
+  },
+  "keywords": [
+    "ai",
+    "gemini",
+    "dream",
+    "generative",
+    "tts"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "dotenv": "^17.2.2",
+    "elevenlabs-node": "^2.0.3",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "vercel": "^47.0.5"
+  }
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dream Weaver</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <!-- Animated Starfield Background -->
+  <div class="stars"></div>
+  <div class="stars2"></div>
+  <div class="stars3"></div>
+
+  <header>
+    <h1>Dream Weaver</h1>
+    <p>Click the button and describe your dream.</p>
+  </header>
+  <main>
+    <div class="input-panel">
+      <button id="recordBtn">🎙️ Weave My Dream</button>
+      <button id="cancelBtn" class="secondary">Cancel</button>
+      <div class="fallback-box">
+        <textarea id="dreamText" placeholder="If mic unsupported or you prefer typing, describe your dream here..."></textarea>
+        <button id="submitTextBtn" class="secondary">Weave Typed Dream</button>
+      </div>
+      <div class="samples">
+        <span class="samples-label">Try a sample:</span>
+        <button class="sample" data-dream="I was walking through a glass forest under a violet sky when a clockwork whale floated above me humming low musical chimes.">Glass Forest</button>
+        <button class="sample" data-dream="I rode a neon train across a desert of liquid light while mirrored dunes melted into the horizon.">Neon Train</button>
+        <button class="sample" data-dream="An orchard on the moon grew glowing fruit that drifted upward instead of falling.">Lunar Orchard</button>
+        <button class="sample" data-dream="A library where the books have wings and fly between shelves, whispering stories as they pass.">Flying Books</button>
+        <button class="sample" data-dream="I was painting with liquid starlight on a canvas made of pure night sky.">Starlight Canvas</button>
+        <button class="sample" data-dream="A city made of giant, interconnected seashells hummed with the sound of a forgotten ocean.">Seashell City</button>
+      </div>
+    </div>
+    <div id="status" aria-live="polite"></div>
+    <h2 id="dreamTitle"></h2>
+    <div id="narrationText" class="narration"></div>
+    <div id="result" class="result-container">
+      <div class="placeholder">Your dream visuals will appear here.</div>
+      <div class="caption" id="sceneCaption"></div>
+    </div>
+  </main>
+  <script src="/script.js"></script>
+</body>
+</html>

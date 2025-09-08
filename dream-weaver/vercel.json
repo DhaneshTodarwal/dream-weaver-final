@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "functions": {
+    "api/weave.js": {
+      "runtime": "nodejs20.x"
+    }
+  },
+  "routes": [
+    { "src": "/api/weave", "dest": "/api/weave.js" }
+  ]
+}
